@@ -1,0 +1,19 @@
+# results written by the scripts (they are regenerated with run_all.sh)
+*.npz
+*.json
+!/.zenodo.json
+!/plunge/bb_fig3b.json
+*.log
+*.txt
+!/requirements.txt
+!/plunge_f640/d1_tasks.txt
+*.pdf
+*.png
+*.so
+*.tar.gz
+out/
+build/
+d1_results/
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it with the metadata below, together with the article that it accompanies."
+title: "scalar-self-force-kasner-schwarzschild: code of 'Self-force on a scalar charge near Kasner singularities and inside a Schwarzschild black hole'"
+type: software
+authors:
+  - family-names: Villatoro
+    given-names: Francisco R.
+    orcid: "https://orcid.org/0000-0003-4314-6213"
+    affiliation: "Escuela de Ingenierías Industriales, Universidad de Málaga, Spain"
+version: "1.0.0"
+date-released: "2026-11-28"
+license: MIT
+repository-code: "https://github.com/FrancisRVillatoro/scalar-self-force-kasner-schwarzschild"
+abstract: "Code that computes the regular field and the self-force on a point scalar charge near Kasner singularities and along a radial plunge into a Schwarzschild black hole down to r = 0.001M: Fourier-mode quadratures for the Kasner coefficients C, G and kappa over the Kasner exponents, exact modes for the exponents of the Schwarzschild interior, a switch-on test of the adiabatic definition, time-domain evolution of the multipoles on null grids regular at the horizon with mode-sum regularization, analyses of the sums near the singularity, and the scripts that produce every table and figure of the article."
+keywords:
+  - self-force
+  - scalar charge
+  - Kasner metric
+  - spacelike singularity
+  - Schwarzschild interior
+  - mode-sum regularization
+  - radiation reaction
